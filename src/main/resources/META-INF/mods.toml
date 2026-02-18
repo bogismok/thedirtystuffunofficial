@@ -1,5 +1,5 @@
 modLoader="javafml"
-loaderVersion="[47,)"
+loaderVersion="[2,)"
 license="All Rights Reserved"
 
 [[mods]]
@@ -16,9 +16,16 @@ description="This mod adds various crops, and some good stuff :)"
 # End of user code block mod configuration
 
 [[dependencies.the_dirty_stuff]]
+    modId="neoforge"
+    type="required"
+    versionRange="[20.4.223,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.the_dirty_stuff]]
     modId="minecraft"
-    mandatory=true
-    versionRange="[1.20.1]"
+    type="required"
+    versionRange="[1.20.4]"
     ordering="NONE"
     side="BOTH"
 

@@ -9,10 +9,10 @@
       "registry_name": "tobacco_seeds",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/block/entity/TobaccoSeedsBlockEntity.java",
-          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_seeds.json",
           "src/main/resources/assets/the_dirty_stuff/blockstates/tobacco_seeds.json",
           "src/main/java/net/mcreator/thedirtystuff/block/TobaccoSeedsBlock.java",
+          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_seeds.json",
+          "src/main/java/net/mcreator/thedirtystuff/block/entity/TobaccoSeedsBlockEntity.java",
           "src/main/resources/assets/the_dirty_stuff/models/item/tobacco_seeds.json"
         ]
       },
@@ -28,9 +28,9 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/thedirtystuff/block/entity/CannabisSeedsBlockEntity.java",
-          "src/main/resources/assets/the_dirty_stuff/blockstates/cannabis_seeds.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_seeds.json",
           "src/main/java/net/mcreator/thedirtystuff/block/CannabisSeedsBlock.java",
+          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_seeds.json",
+          "src/main/resources/assets/the_dirty_stuff/blockstates/cannabis_seeds.json",
           "src/main/resources/assets/the_dirty_stuff/models/item/cannabis_seeds.json"
         ]
       },
@@ -45,9 +45,9 @@
       "registry_name": "cocaine_seeds",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/block/entity/CocaineSeedsBlockEntity.java",
-          "src/main/java/net/mcreator/thedirtystuff/block/CocaineSeedsBlock.java",
           "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_seeds.json",
+          "src/main/java/net/mcreator/thedirtystuff/block/CocaineSeedsBlock.java",
+          "src/main/java/net/mcreator/thedirtystuff/block/entity/CocaineSeedsBlockEntity.java",
           "src/main/resources/assets/the_dirty_stuff/blockstates/cocaine_seeds.json",
           "src/main/resources/assets/the_dirty_stuff/models/item/cocaine_seeds.json"
         ]
@@ -63,11 +63,11 @@
       "registry_name": "opium_seeds",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/blockstates/opium_seeds.json",
-          "src/main/java/net/mcreator/thedirtystuff/block/entity/OpiumSeedsBlockEntity.java",
-          "src/main/resources/assets/the_dirty_stuff/models/block/opium_seeds.json",
           "src/main/java/net/mcreator/thedirtystuff/block/OpiumSeedsBlock.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/opium_seeds.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/opium_seeds.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/opium_seeds.json",
+          "src/main/java/net/mcreator/thedirtystuff/block/entity/OpiumSeedsBlockEntity.java",
+          "src/main/resources/assets/the_dirty_stuff/blockstates/opium_seeds.json"
         ]
       },
       "path": "~/Crops/Opium"
@@ -81,11 +81,11 @@
       "registry_name": "ephedra_seeds",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/block/EphedraSeedsBlock.java",
-          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_seeds.json",
-          "src/main/java/net/mcreator/thedirtystuff/block/entity/EphedraSeedsBlockEntity.java",
+          "src/main/resources/assets/the_dirty_stuff/models/item/ephedra_seeds.json",
           "src/main/resources/assets/the_dirty_stuff/blockstates/ephedra_seeds.json",
-          "src/main/resources/assets/the_dirty_stuff/models/item/ephedra_seeds.json"
+          "src/main/java/net/mcreator/thedirtystuff/block/entity/EphedraSeedsBlockEntity.java",
+          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_seeds.json",
+          "src/main/java/net/mcreator/thedirtystuff/block/EphedraSeedsBlock.java"
         ]
       },
       "path": "~/Crops/Ephedra"
@@ -114,8 +114,8 @@
       "registry_name": "tobacco_leafs",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/item/tobacco_leafs.json",
-          "src/main/java/net/mcreator/thedirtystuff/item/TobaccoLeafsItem.java"
+          "src/main/java/net/mcreator/thedirtystuff/item/TobaccoLeafsItem.java",
+          "src/main/resources/assets/the_dirty_stuff/models/item/tobacco_leafs.json"
         ]
       },
       "path": "~/Items/Tobacco"
@@ -129,8 +129,8 @@
       "registry_name": "dried_tobacco_leaf",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/DriedTobaccoLeafItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/dried_tobacco_leaf.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/dried_tobacco_leaf.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/DriedTobaccoLeafItem.java"
         ]
       },
       "path": "~/Items/Tobacco"
@@ -144,8 +144,8 @@
       "registry_name": "tobacco",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/TobaccoItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/tobacco.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/tobacco.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/TobaccoItem.java"
         ]
       },
       "path": "~/Items/Tobacco"
@@ -159,8 +159,8 @@
       "registry_name": "cannabis_bud",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/item/cannabis_bud.json",
-          "src/main/java/net/mcreator/thedirtystuff/item/CannabisBudItem.java"
+          "src/main/java/net/mcreator/thedirtystuff/item/CannabisBudItem.java",
+          "src/main/resources/assets/the_dirty_stuff/models/item/cannabis_bud.json"
         ]
       },
       "path": "~/Items/Cannabis"
@@ -174,8 +174,8 @@
       "registry_name": "cannabis",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/item/cannabis.json",
-          "src/main/java/net/mcreator/thedirtystuff/item/CannabisItem.java"
+          "src/main/java/net/mcreator/thedirtystuff/item/CannabisItem.java",
+          "src/main/resources/assets/the_dirty_stuff/models/item/cannabis.json"
         ]
       },
       "path": "~/Items/Cannabis"
@@ -189,8 +189,8 @@
       "registry_name": "cocaine_leafs",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/item/cocaine_leafs.json",
-          "src/main/java/net/mcreator/thedirtystuff/item/CocaineLeafsItem.java"
+          "src/main/java/net/mcreator/thedirtystuff/item/CocaineLeafsItem.java",
+          "src/main/resources/assets/the_dirty_stuff/models/item/cocaine_leafs.json"
         ]
       },
       "path": "~/Items/Cocaine"
@@ -204,8 +204,8 @@
       "registry_name": "opium_head",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/OpiumHeadItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/opium_head.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/opium_head.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/OpiumHeadItem.java"
         ]
       },
       "path": "~/Items/Opium"
@@ -219,8 +219,8 @@
       "registry_name": "opium_bottle",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/OpiumBottleItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/opium_bottle.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/opium_bottle.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/OpiumBottleItem.java"
         ]
       },
       "path": "~/Items/Opium"
@@ -279,8 +279,8 @@
       "registry_name": "cigar",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/CigarItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/cigar.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/cigar.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/CigarItem.java"
         ]
       },
       "path": "~/Items/Cigar"
@@ -294,8 +294,8 @@
       "registry_name": "joint",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/JointItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/joint.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/joint.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/JointItem.java"
         ]
       },
       "path": "~/Items/Joint"
@@ -309,8 +309,8 @@
       "registry_name": "cocaine",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/item/cocaine.json",
-          "src/main/java/net/mcreator/thedirtystuff/item/CocaineItem.java"
+          "src/main/java/net/mcreator/thedirtystuff/item/CocaineItem.java",
+          "src/main/resources/assets/the_dirty_stuff/models/item/cocaine.json"
         ]
       },
       "path": "~/Items/Cocaine"
@@ -399,8 +399,8 @@
       "registry_name": "tobacco_package",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/TobaccoPackageItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/tobacco_package.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/tobacco_package.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/TobaccoPackageItem.java"
         ]
       },
       "path": "~/Items/Packages"
@@ -414,8 +414,8 @@
       "registry_name": "cannabis_buds_package",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/item/cannabis_buds_package.json",
-          "src/main/java/net/mcreator/thedirtystuff/item/CannabisBudsPackageItem.java"
+          "src/main/java/net/mcreator/thedirtystuff/item/CannabisBudsPackageItem.java",
+          "src/main/resources/assets/the_dirty_stuff/models/item/cannabis_buds_package.json"
         ]
       },
       "path": "~/Items/Packages"
@@ -429,8 +429,8 @@
       "registry_name": "cannabis_package",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/CannabisPackageItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/cannabis_package.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/cannabis_package.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/CannabisPackageItem.java"
         ]
       },
       "path": "~/Items/Packages"
@@ -489,8 +489,8 @@
       "registry_name": "cocaine_package",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/CocainePackageItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/cocaine_package.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/cocaine_package.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/CocainePackageItem.java"
         ]
       },
       "path": "~/Items/Packages"
@@ -504,8 +504,8 @@
       "registry_name": "ephedra_stems_package",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/item/ephedra_stems_package.json",
-          "src/main/java/net/mcreator/thedirtystuff/item/EphedraStemsPackageItem.java"
+          "src/main/java/net/mcreator/thedirtystuff/item/EphedraStemsPackageItem.java",
+          "src/main/resources/assets/the_dirty_stuff/models/item/ephedra_stems_package.json"
         ]
       },
       "path": "~/Items/Packages"
@@ -519,8 +519,8 @@
       "registry_name": "amphetamine_package",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/AmphetaminePackageItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/amphetamine_package.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/amphetamine_package.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/AmphetaminePackageItem.java"
         ]
       },
       "path": "~/Items/Packages"
@@ -534,8 +534,8 @@
       "registry_name": "methamphetamine_package",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/item/MethamphetaminePackageItem.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/methamphetamine_package.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/methamphetamine_package.json",
+          "src/main/java/net/mcreator/thedirtystuff/item/MethamphetaminePackageItem.java"
         ]
       },
       "path": "~/Items/Packages"
@@ -549,12 +549,12 @@
       "registry_name": "workstation",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/block/WorkstationBlock.java",
           "src/main/resources/assets/the_dirty_stuff/models/block/workstation.json",
+          "src/main/resources/assets/the_dirty_stuff/blockstates/workstation.json",
           "src/main/resources/data/the_dirty_stuff/loot_tables/blocks/workstation.json",
-          "src/main/resources/assets/the_dirty_stuff/models/item/workstation.json",
+          "src/main/java/net/mcreator/thedirtystuff/block/WorkstationBlock.java",
           "src/main/java/net/mcreator/thedirtystuff/block/entity/WorkstationBlockEntity.java",
-          "src/main/resources/assets/the_dirty_stuff/blockstates/workstation.json"
+          "src/main/resources/assets/the_dirty_stuff/models/item/workstation.json"
         ]
       },
       "path": "~/Workstation"
@@ -568,11 +568,11 @@
       "registry_name": "mortar_and_pestle",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/block/entity/MortarAndPestleBlockEntity.java",
-          "src/main/resources/assets/the_dirty_stuff/blockstates/mortar_and_pestle.json",
-          "src/main/resources/data/the_dirty_stuff/loot_tables/blocks/mortar_and_pestle.json",
           "src/main/java/net/mcreator/thedirtystuff/block/MortarAndPestleBlock.java",
+          "src/main/resources/assets/the_dirty_stuff/blockstates/mortar_and_pestle.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/mortar_and_pestle.json",
+          "src/main/java/net/mcreator/thedirtystuff/block/entity/MortarAndPestleBlockEntity.java",
+          "src/main/resources/data/the_dirty_stuff/loot_tables/blocks/mortar_and_pestle.json",
           "src/main/resources/assets/the_dirty_stuff/models/item/mortar_and_pestle.json"
         ]
       },
@@ -587,12 +587,12 @@
       "registry_name": "boiling_flask",
       "metadata": {
         "files": [
+          "src/main/resources/assets/the_dirty_stuff/models/item/boiling_flask.json",
           "src/main/resources/data/the_dirty_stuff/loot_tables/blocks/boiling_flask.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/boiling_flask.json",
           "src/main/resources/assets/the_dirty_stuff/blockstates/boiling_flask.json",
-          "src/main/java/net/mcreator/thedirtystuff/block/entity/BoilingFlaskBlockEntity.java",
+          "src/main/resources/assets/the_dirty_stuff/models/block/boiling_flask.json",
           "src/main/java/net/mcreator/thedirtystuff/block/BoilingFlaskBlock.java",
-          "src/main/resources/assets/the_dirty_stuff/models/item/boiling_flask.json"
+          "src/main/java/net/mcreator/thedirtystuff/block/entity/BoilingFlaskBlockEntity.java"
         ]
       },
       "path": "~/Boiling Flask"
@@ -606,13 +606,13 @@
       "registry_name": "tobacco_crop",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_5.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_2.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_6.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_3.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_1.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_0.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_4.json"
+          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_4.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_2.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_3.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_6.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_5.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/tobacco_crop_blockstate_0.json"
         ]
       },
       "path": "~/Crops/Tobacco"
@@ -640,8 +640,8 @@
       "registry_name": "workstation_gui",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedirtystuff/client/gui/WorkstationGUIScreen.java",
-          "src/main/java/net/mcreator/thedirtystuff/world/inventory/WorkstationGUIMenu.java"
+          "src/main/java/net/mcreator/thedirtystuff/world/inventory/WorkstationGUIMenu.java",
+          "src/main/java/net/mcreator/thedirtystuff/client/gui/WorkstationGUIScreen.java"
         ]
       },
       "path": "~/Workstation/GUI"
@@ -1725,13 +1725,13 @@
       "registry_name": "cocaine_crop",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_4.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_3.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_0.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_1.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_5.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_6.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_0.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_2.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_3.json"
+          "src/main/resources/assets/the_dirty_stuff/models/block/cocaine_crop_blockstate_4.json"
         ]
       },
       "path": "~/Crops/Cocaine"
@@ -1759,13 +1759,13 @@
       "registry_name": "ephedra_crop",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_6.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_3.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_2.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_3.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_4.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_6.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_5.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_0.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_1.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_4.json"
+          "src/main/resources/assets/the_dirty_stuff/models/block/ephedra_crop_blockstate_0.json"
         ]
       },
       "path": "~/Crops/Ephedra"
@@ -1793,13 +1793,13 @@
       "registry_name": "opium_crop",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_0.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_6.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_3.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_1.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_5.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_4.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_0.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_3.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_2.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_4.json"
+          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_5.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/opium_crop_blockstate_6.json"
         ]
       },
       "path": "~/Crops/Opium"
@@ -1827,10 +1827,10 @@
       "registry_name": "mortar_and_pestle_types",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/block/mortar_and_pestle_types_blockstate_2.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/mortar_and_pestle_types_blockstate_3.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/mortar_and_pestle_types_blockstate_1.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/mortar_and_pestle_types_blockstate_0.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/mortar_and_pestle_types_blockstate_1.json"
+          "src/main/resources/assets/the_dirty_stuff/models/block/mortar_and_pestle_types_blockstate_3.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/mortar_and_pestle_types_blockstate_2.json"
         ]
       },
       "path": "~/Mortar And Pestle"
@@ -1986,9 +1986,9 @@
       "registry_name": "boiling_flask_types",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/block/boiling_flask_types_blockstate_0.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/boiling_flask_types_blockstate_2.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/boiling_flask_types_blockstate_1.json"
+          "src/main/resources/assets/the_dirty_stuff/models/block/boiling_flask_types_blockstate_1.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/boiling_flask_types_blockstate_0.json"
         ]
       },
       "path": "~/Boiling Flask"
@@ -2342,13 +2342,13 @@
       "registry_name": "cannabis_crop",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_0.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_6.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_4.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_3.json",
           "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_2.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_4.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_1.json",
-          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_5.json"
+          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_6.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_0.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_5.json",
+          "src/main/resources/assets/the_dirty_stuff/models/block/cannabis_crop_blockstate_1.json"
         ]
       },
       "path": "~/Crops/Cannabis"
@@ -2878,9 +2878,9 @@
       "itemGroup.tab_the_dirty_stuff_tab": "The Dirty Stuff",
       "item.the_dirty_stuff.tobacco_leaf": "Liść Tytoniu",
       "item.the_dirty_stuff.opium_heads_package": "Paczka Główek Opium",
-      "block.the_dirty_stuff.cannabis_seeds": "Nasiona Konopi",
-      "item.the_dirty_stuff.joint": "Skręt",
       "item.the_dirty_stuff.cocaine_package": "Paczka Kokainy",
+      "item.the_dirty_stuff.joint": "Skręt",
+      "block.the_dirty_stuff.cannabis_seeds": "Nasiona Konopi",
       "gui.the_dirty_stuff.workstation_gui.label_workstation": "Stacja Robocza",
       "item.the_dirty_stuff.opium": "Opium",
       "item.the_dirty_stuff.methamphetamine_package": "Paczka Metamfetaminy",
@@ -2921,9 +2921,9 @@
       "itemGroup.tab_the_dirty_stuff_tab": "The Dirty Stuff",
       "item.the_dirty_stuff.tobacco_leaf": "Tobacco Leaf",
       "item.the_dirty_stuff.opium_heads_package": "Opium Heads Package",
-      "block.the_dirty_stuff.cannabis_seeds": "Cannabis Seeds",
-      "item.the_dirty_stuff.joint": "Joint",
       "item.the_dirty_stuff.cocaine_package": "Cocaine Package",
+      "item.the_dirty_stuff.joint": "Joint",
+      "block.the_dirty_stuff.cannabis_seeds": "Cannabis Seeds",
       "gui.the_dirty_stuff.workstation_gui.label_workstation": "Workstation",
       "item.the_dirty_stuff.opium": "Opium",
       "item.the_dirty_stuff.methamphetamine_package": "Methamphetamine Package",
@@ -3073,7 +3073,7 @@
     "dependencies": [],
     "dependants": [],
     "mcreatorDependencies": [],
-    "currentGenerator": "forge-1.20.1",
+    "currentGenerator": "neoforge-1.20.4",
     "credits": "Shoutout to guys from discord server for awesome ideas and motivation! \\nMod was created using MCreator - https://mcreator.net",
     "modElementsPackage": "net.mcreator.thedirtystuff"
   },

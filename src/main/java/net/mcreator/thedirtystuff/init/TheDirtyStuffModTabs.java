@@ -4,8 +4,8 @@
  */
 package net.mcreator.thedirtystuff.init;
 
-import net.minecraftforge.registries.RegistryObject;
-import net.minecraftforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.DeferredHolder;
 
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.item.ItemStack;
@@ -17,7 +17,7 @@ import net.mcreator.thedirtystuff.TheDirtyStuffMod;
 
 public class TheDirtyStuffModTabs {
 	public static final DeferredRegister<CreativeModeTab> REGISTRY = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, TheDirtyStuffMod.MODID);
-	public static final RegistryObject<CreativeModeTab> THE_DIRTY_STUFF_TAB = REGISTRY.register("the_dirty_stuff_tab",
+	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> THE_DIRTY_STUFF_TAB = REGISTRY.register("the_dirty_stuff_tab",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.the_dirty_stuff.the_dirty_stuff_tab")).icon(() -> new ItemStack(Blocks.DIRT)).displayItems((parameters, tabData) -> {
 				tabData.accept(TheDirtyStuffModBlocks.TOBACCO_SEEDS.get().asItem());
 				tabData.accept(TheDirtyStuffModBlocks.CANNABIS_SEEDS.get().asItem());

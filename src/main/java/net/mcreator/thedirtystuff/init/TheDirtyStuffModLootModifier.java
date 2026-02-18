@@ -2,16 +2,15 @@ package net.mcreator.thedirtystuff.init;
 
 import org.checkerframework.checker.units.qual.m;
 
-import net.minecraftforge.registries.RegistryObject;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.fml.event.lifecycle.FMLConstructModEvent;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.common.loot.LootModifier;
-import net.minecraftforge.common.loot.IGlobalLootModifier;
+import net.neoforged.neoforge.registries.NeoForgeRegistries;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.common.loot.LootModifier;
+import net.neoforged.neoforge.common.loot.IGlobalLootModifier;
+import net.neoforged.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.neoforged.fml.event.lifecycle.FMLConstructModEvent;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.IEventBus;
 
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -53,14 +52,14 @@ public class TheDirtyStuffModLootModifier {
 		}
 	}
 
-	public static final DeferredRegister<Codec<? extends IGlobalLootModifier>> LOOT_MODIFIERS = DeferredRegister.create(ForgeRegistries.Keys.GLOBAL_LOOT_MODIFIER_SERIALIZERS, "the_dirty_stuff");
-	public static final RegistryObject<Codec<TheDirtyStuffModLootTableModifier>> LOOT_MODIFIER = LOOT_MODIFIERS.register("the_dirty_stuff_loot_modifier", TheDirtyStuffModLootTableModifier.CODEC);
+	public static final DeferredRegister<Codec<? extends IGlobalLootModifier>> LOOT_MODIFIER = DeferredRegister.create(NeoForgeRegistries.Keys.GLOBAL_LOOT_MODIFIER_SERIALIZERS, "the_dirty_stuff");
 
 	@SubscribeEvent
 	public static void register(FMLConstructModEvent event) {
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
 		event.enqueueWork(() -> {
-			LOOT_MODIFIERS.register(bus);
+			LOOT_MODIFIER.register("the_dirty_stuff_loot_modifier", TheDirtyStuffModLootTableModifier.CODEC);
+			LOOT_MODIFIER.register(bus);
 		});
 	}
 }

@@ -1,7 +1,5 @@
 package net.mcreator.thedirtystuff.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
-
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.GameType;
@@ -18,6 +16,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.chat.Component;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.BlockPos;
 import net.minecraft.client.Minecraft;
@@ -35,11 +34,9 @@ public class CigaretteRightclickedProcedure {
 		double xpos = 0;
 		if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.FLINT_AND_STEEL) {
 			{
-				boolean _setval = true;
-				entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.cigarette = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				TheDirtyStuffModVariables.PlayerVariables _vars = entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES);
+				_vars.cigarette = true;
+				_vars.syncPlayerVariables(entity);
 			}
 			itemstack.shrink(1);
 			if (!(new Object() {
@@ -68,7 +65,7 @@ public class CigaretteRightclickedProcedure {
 			if (entity instanceof Player _player)
 				_player.getCooldowns().addCooldown(TheDirtyStuffModItems.CIGARETTE.get(), 300);
 			TheDirtyStuffMod.queueServerWork(200, () -> {
-				if ((entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new TheDirtyStuffModVariables.PlayerVariables())).cigarette) {
+				if (entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES).cigarette) {
 					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
 						_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 100, 0));
 				}
@@ -81,9 +78,9 @@ public class CigaretteRightclickedProcedure {
 			if (!world.isClientSide()) {
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
-						_level.playSound(null, BlockPos.containing(x + 0.5, y + entity.getBbHeight(), z + 0.5), ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("item.flintandsteel.use")), SoundSource.NEUTRAL, (float) 0.2, 1);
+						_level.playSound(null, BlockPos.containing(x + 0.5, y + entity.getBbHeight(), z + 0.5), BuiltInRegistries.SOUND_EVENT.get(new ResourceLocation("item.flintandsteel.use")), SoundSource.NEUTRAL, (float) 0.2, 1);
 					} else {
-						_level.playLocalSound((x + 0.5), (y + entity.getBbHeight()), (z + 0.5), ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("item.flintandsteel.use")), SoundSource.NEUTRAL, (float) 0.2, 1, false);
+						_level.playLocalSound((x + 0.5), (y + entity.getBbHeight()), (z + 0.5), BuiltInRegistries.SOUND_EVENT.get(new ResourceLocation("item.flintandsteel.use")), SoundSource.NEUTRAL, (float) 0.2, 1, false);
 					}
 				}
 			}

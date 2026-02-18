@@ -1,9 +1,9 @@
 package net.mcreator.thedirtystuff.procedures;
 
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.eventbus.api.Event;
-import net.minecraftforge.event.entity.living.LivingEntityUseItemEvent;
+import net.neoforged.neoforge.event.entity.living.LivingEntityUseItemEvent;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
@@ -31,53 +31,39 @@ public class MilkDetectProcedure {
 			return;
 		if (itemstack.getItem() == Items.MILK_BUCKET) {
 			{
-				boolean _setval = false;
-				entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.joint = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				TheDirtyStuffModVariables.PlayerVariables _vars = entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES);
+				_vars.joint = false;
+				_vars.syncPlayerVariables(entity);
 			}
 			{
-				boolean _setval = false;
-				entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.cigarette = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				TheDirtyStuffModVariables.PlayerVariables _vars = entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES);
+				_vars.cigarette = false;
+				_vars.syncPlayerVariables(entity);
 			}
 			{
-				boolean _setval = false;
-				entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.cigar = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				TheDirtyStuffModVariables.PlayerVariables _vars = entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES);
+				_vars.cigar = false;
+				_vars.syncPlayerVariables(entity);
 			}
 			{
-				boolean _setval = false;
-				entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.cocaine = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				TheDirtyStuffModVariables.PlayerVariables _vars = entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES);
+				_vars.cocaine = false;
+				_vars.syncPlayerVariables(entity);
 			}
 			{
-				boolean _setval = false;
-				entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.opium = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				TheDirtyStuffModVariables.PlayerVariables _vars = entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES);
+				_vars.opium = false;
+				_vars.syncPlayerVariables(entity);
 			}
 			{
-				boolean _setval = false;
-				entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.amphetamine = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				TheDirtyStuffModVariables.PlayerVariables _vars = entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES);
+				_vars.amphetamine = false;
+				_vars.syncPlayerVariables(entity);
 			}
 			{
-				boolean _setval = false;
-				entity.getCapability(TheDirtyStuffModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.methamphetamine = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				TheDirtyStuffModVariables.PlayerVariables _vars = entity.getData(TheDirtyStuffModVariables.PLAYER_VARIABLES);
+				_vars.methamphetamine = false;
+				_vars.syncPlayerVariables(entity);
 			}
 		}
 	}
